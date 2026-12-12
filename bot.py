@@ -11,8 +11,8 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 LATITUDE, LONGITUDE = range(2)
 
 # The one coordinate pair that unlocks the next clue
-SECRET_LATITUDE = 43.91509649375441
-SECRET_LONGITUDE = -113.61174503277874
+SECRET_LATITUDE = 43.9151
+SECRET_LONGITUDE = -113.6117
 SECRET_LINK = "https://youtu.be/ZKcN9mXCPP0"
 SECRET_DESCRIPTION = "go with 37 with the number where lilly is locked"
 
@@ -40,8 +40,8 @@ def is_valid_coordinate(text: str) -> bool:
 def is_secret_location(latitude: str, longitude: str) -> bool:
     """True only for the exact secret coordinates.
 
-    Both numbers must be entered in full; a shortened or rounded version
-    such as 43.9151 does not count.
+    Both numbers must match to all four decimals; a shorter, longer or
+    nearby value such as 43.915 or 43.91512 does not count.
     """
     return float(latitude) == SECRET_LATITUDE and float(longitude) == SECRET_LONGITUDE
 
