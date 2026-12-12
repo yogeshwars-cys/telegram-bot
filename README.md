@@ -1,7 +1,7 @@
 # Telegram coordinates bot
 
 Asks for a latitude and longitude via `/start`. Only the exact pair
-`43.91522763578687`, `-113.61173108716417` receives the YouTube link.
+`43.91509649375441`, `-113.61174503277874` receives the YouTube link.
 Other coordinates receive no link.
 Uses long polling, so it runs as a worker (no web port needed).
 
@@ -35,7 +35,7 @@ python bot.py
 ```
 
 Keep this terminal open while testing. In Telegram, send `/start` to your bot,
-then send `43.91522763578687` and `-113.61173108716417` as separate messages.
+then send `43.91509649375441` and `-113.61174503277874` as separate messages.
 The reply should contain `https://youtu.be/ZKcN9mXCPP0`. Any other valid pair
 receives a rejection without a link. Press `Ctrl+C` in the terminal to stop the bot.
 
